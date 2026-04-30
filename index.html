@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mahir Patel | Portfolio</title>
+    <meta name="description"
+        content="Mahir Patel – B.Tech Civil Engineering student at Pandit Deendayal Energy University. Learning Continuously, Creating Meaningfully." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-logo">Mahir Patel</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#hero" onclick="closeMenu()">Home</a></li>
+            <li><a href="#introduction" onclick="closeMenu()">Intro</a></li>
+            <li><a href="#resume" onclick="closeMenu()">Resume</a></li>
+            <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
+            <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+            <li><a href="#leadership" onclick="closeMenu()">Teamwork</a></li>
+            <li><a href="#ethics" onclick="closeMenu()">Ethics</a></li>
+            <li><a href="#conclusion" onclick="closeMenu()">Conclusion</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-glow"></div>
+        <div class="hero-content">
+            <div class="profile-container">
+                <div class="profile-ring">
+                    <div class="profile-img-wrap">
+                        <img src="profile.jpg" alt="Mahir Patel" class="profile-img" id="profile-photo" />
+                    </div>
+                </div>
+            </div>
+            <h1 class="hero-name">Mahir Patel</h1>
+            <p class="hero-degree">B.Tech – Civil Engineering</p>
+            <p class="hero-uni">Pandit Deendayal Energy University</p>
+            <p class="hero-date">Submission Date: April 29, 2026</p>
+            <p class="hero-tagline">"Synthesizing structural precision with sustainable innovation to shape the urban
+                frontier."
+            </p>
+            <a href="#contents" class="btn-explore" id="explore-btn">View My Journey &nbsp;↓</a>
+        </div>
+    </section>
+
+    <!-- ===== TABLE OF CONTENTS ===== -->
+    <section class="section alt-section" id="contents">
+        <div class="container">
+            <h2 class="section-title">Table of Contents</h2>
+            <div class="toc-grid">
+                <ul class="toc-list">
+                    <li><a href="#introduction">1. Introduction & Learning Philosophy</a></li>
+                    <li><a href="#resume">2. Comprehensive Resume / CV</a></li>
+                    <li><a href="#projects">3. Interdisciplinary Projects & Research</a></li>
+                    <li><a href="#skills">4. Advanced Skill Development & Mastery</a></li>
+                    <li><a href="#leadership">5. Collaborative & Leadership Experiences</a></li>
+                    <li><a href="#ethics">6. Global Awareness & Ethical Considerations</a></li>
+                    <li><a href="#aspirations">7. Future Aspirations</a></li>
+                    <li><a href="#conclusion">8. Conclusion & SWOT Analysis</a></li>
+                    <li><a href="#testimonials">9. Testimonials</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== INTRODUCTION & LEARNING PHILOSOPHY ===== -->
+    <section class="section dark-section" id="introduction">
+        <div class="container">
+            <h2 class="section-title">Introduction &amp; Learning Philosophy</h2>
+            <div class="about-text">
+                <p>Hello! I'm Mahir Patel, a passionate Civil Engineering student at Pandit Deendayal Energy University.
+                    My
+                    journey into technology began with curiosity and has evolved into a dedicated pursuit of knowledge,
+                    innovation, and meaningful impact.</p>
+                <p>From my first site visit to designing complex structural models, every step has been a learning
+                    opportunity. I believe that engineering is not just about calculations—it's about building safe,
+                    sustainable environments that improve people's quality of life.</p>
+            </div>
+            <div class="philosophy-cards">
+                <div class="card" id="card-curiosity">
+                    <div class="card-icon">💡</div>
+                    <h3>Curiosity</h3>
+                    <p>Always asking "why" and "how" to go beyond the surface of every problem.</p>
+                </div>
+                <div class="card" id="card-innovation">
+                    <div class="card-icon">🚀</div>
+                    <h3>Innovation</h3>
+                    <p>Building solutions that push boundaries and create meaningful real-world impact.</p>
+                </div>
+                <div class="card" id="card-collaboration">
+                    <div class="card-icon">🤝</div>
+                    <h3>Collaboration</h3>
+                    <p>Believing the best ideas always emerge from working and growing together.</p>
+                </div>
+            </div>
+
+            <!-- My Learning Journey inside Introduction -->
+            <h2 class="section-title" style="margin-top:4rem;">My Learning Journey</h2>
+            <div class="timeline">
+                <div class="timeline-item" id="journey-mongodb">
+                    <div class="timeline-icon mongodb">M</div>
+                    <div class="timeline-content">
+                        <h3>MongoDB &amp; Databases</h3>
+                        <p>Learned NoSQL database design, CRUD operations, and aggregation pipelines to handle large
+                            datasets
+                            efficiently.</p>
+                        <span class="timeline-tag">Database</span>
+                    </div>
+                </div>
+                <div class="timeline-item" id="journey-react">
+                    <div class="timeline-icon react">⚛</div>
+                    <div class="timeline-content">
+                        <h3>React &amp; Frontend Development</h3>
+                        <p>Built dynamic, responsive user interfaces using React, hooks, and component-based
+                            architecture.</p>
+                        <span class="timeline-tag">Frontend</span>
+                    </div>
+                </div>
+                <div class="timeline-item" id="journey-node">
+                    <div class="timeline-icon node">N</div>
+                    <div class="timeline-content">
+                        <h3>Node.js &amp; Backend</h3>
+                        <p>Developed RESTful APIs, handled authentication, and managed server-side logic using Node.js
+                            and Express.
+                        </p>
+                        <span class="timeline-tag">Backend</span>
+                    </div>
+                </div>
+                <div class="timeline-item" id="journey-python">
+                    <div class="timeline-icon python">Py</div>
+                    <div class="timeline-content">
+                        <h3>Python &amp; AI / ML</h3>
+                        <p>Explored machine learning algorithms, data analysis with Pandas, and building intelligent
+                            applications.
+                        </p>
+                        <span class="timeline-tag">AI / ML</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section alt-section" id="resume">
+        <div class="container">
+            <h2 class="section-title">Resume / CV</h2>
+
+            <!-- Experience & Job Profile -->
+            <div class="resume-block">
+                <h3 class="resume-heading">💼 Work Experience & Job Profile</h3>
+                <div class="resume-card" style="margin-bottom:1rem;">
+                    <div class="resume-card-left">
+                        <h4>Full Stack Development Intern</h4>
+                        <p>TechVision Solutions, Ahmedabad</p>
+                        <ul class="resume-details">
+                            <li>Assisted in developing a cloud-based inventory management system using React and
+                                Node.js.</li>
+                            <li>Optimized database queries in MongoDB, reducing page load times by 20%.</li>
+                            <li>Collaborated with the UI/UX team to implement responsive design patterns.</li>
+                        </ul>
+                    </div>
+                    <div class="resume-card-right">
+                        <span class="resume-year">June 2025 – Aug 2025</span>
+                        <span class="resume-tag">Internship</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Education -->
+            <div class="resume-block">
+                <h3 class="resume-heading">🎓 Education</h3>
+                <div class="resume-card" style="margin-bottom:1rem;">
+                    <div class="resume-card-left">
+                        <h4>B.Tech – Civil Engineering</h4>
+                        <p>Pandit Deendayal Energy University, Gandhinagar</p>
+                        <p><strong>Specialization:</strong> Structural & Infrastructure Engineering</p>
+                    </div>
+                    <div class="resume-card-right">
+                        <span class="resume-year">2023 – 2027</span>
+                        <span class="resume-tag">CGPA: 9.1</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills -->
+            <div class="resume-block">
+                <h3 class="resume-heading">🛠️ Skills (Technical & Soft)</h3>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon">�️</div>
+                        <span>AutoCAD / Revit</span>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="92%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">�</div>
+                        <span>Structural Analysis</span>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="88%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">�</div>
+                        <span>Concrete Tech</span>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">�</div>
+                        <span>Surveying</span>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="90%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interests, Certifications, Awards -->
+            <div class="resume-grid-triple">
+                <div class="resume-sub-block">
+                    <h3>🌟 Areas of Interest</h3>
+                    <ul>
+                        <li>Machine Learning & AI</li>
+                        <li>Cloud Computing Architecture</li>
+                        <li>Blockchain Technology</li>
+                    </ul>
+                </div>
+                <div class="resume-sub-block">
+                    <h3>📜 Certifications</h3>
+                    <ul>
+                        <li>AWS Certified Cloud Practitioner</li>
+                        <li>Google Data Analytics Professional</li>
+                        <li>DeepLearning.AI TensorFlow Developer</li>
+                    </ul>
+                </div>
+                <div class="resume-sub-block">
+                    <h3>🏆 Awards & Honors</h3>
+                    <ul>
+                        <li>1st Place - National Level Hackathon 2024</li>
+                        <li>Dean's Merit Scholarship Recipient</li>
+                        <li>Best Innovative Project - PDEU Expo</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Volunteering, Co-Curricular & Hobbies -->
+            <div class="resume-grid-triple" style="margin-top:2rem;">
+                <div class="resume-sub-block">
+                    <h3>🌱 Volunteer Experience</h3>
+                    <ul>
+                        <li>Technical Lead at CodeForAll NGO</li>
+                        <li>Student Mentor for PDEU IEEE Branch</li>
+                    </ul>
+                </div>
+                <div class="resume-sub-block">
+                    <h3>🏀 Co-Curriculars</h3>
+                    <ul>
+                        <li>Captain of University Basketball Team</li>
+                        <li>Core Member - PDEU Cultural Committee</li>
+                    </ul>
+                </div>
+                <div class="resume-sub-block">
+                    <h3>🎨 Hobbies</h3>
+                    <ul>
+                        <li>Competitive Chess</li>
+                        <li>Digital Illustration</li>
+                        <li>Travel Photography</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="resume-download-wrap">
+                <a href="#" class="btn-download" id="download-resume-btn">⬇ Download Full CV</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section dark-section" id="projects">
+        <div class="container">
+            <h2 class="section-title">Interdisciplinary Projects & Research</h2>
+
+            <!-- Project 1 -->
+            <div class="project-detailed-card">
+                <div class="project-main">
+                    <div class="project-header">
+                        <span class="project-badge">Structural + AI</span>
+                        <h3>EcoBridge: SHM Monitoring</h3>
+                    </div>
+                    <p class="project-intro">An interdisciplinary endeavor combining structural engineering with IoT
+                        sensors to
+                        predict fatigue in urban bridge architectures.</p>
+
+                    <div class="project-grid-inner">
+                        <div>
+                            <h4>🎯 Objectives</h4>
+                            <p>To implement a real-time Structural Health Monitoring (SHM) system that reduces
+                                maintenance costs by
+                                30%.</p>
+                        </div>
+                        <div>
+                            <h4>🧪 Methodologies</h4>
+                            <p>Utilized vibration sensors and strain gauges integrated with a predictive analytics model
+                                developed at
+                                PDEU's Civil Lab.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-analysis">
+                    <h4>💡 Critical Analysis & Innovation</h4>
+                    <p><strong>Challenge:</strong> Sensor noise during heavy traffic peaks. <br>
+                        <strong>Solution:</strong> Developed a filtering algorithm based on wavelet transforms to
+                        isolate structural
+                        vibrations.
+                    </p>
+                    <p><strong>Outcome:</strong> Successfully detected micro-fissures 6 months before scheduled
+                        inspections.</p>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-detailed-card">
+                <div class="project-main">
+                    <div class="project-header">
+                        <span class="project-badge">Materials + Sustainability</span>
+                        <h3>GreenFound: Recycled Concrete</h3>
+                    </div>
+                    <p class="project-intro">Researching high-performance concrete using recycled aggregate and
+                        industrial
+                        by-products to minimize the carbon footprint of future infrastructure.</p>
+
+                    <div class="project-grid-inner">
+                        <div>
+                            <h4>🎯 Objectives</h4>
+                            <p>To achieve a 15% reduction in CO2 emissions without compromising load-bearing capacity.
+                            </p>
+                        </div>
+                        <div>
+                            <h4>🧪 Methodologies</h4>
+                            <p>Conducted extensive compressive strength testing and fly-ash integration studies using IS
+                                456-2000
+                                standards.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-analysis">
+                    <h4>💡 Critical Analysis & Innovation</h4>
+                    <p><strong>Challenge:</strong> Reduced workability in high fly-ash mixes. <br>
+                        <strong>Solution:</strong> Optimized the superplasticizer dosage to maintain slump without
+                        sacrificing
+                        early-age strength.
+                    </p>
+                    <p><strong>Outcome:</strong> Verified a material that is 10% more durable than M30 grade concrete.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ADVANCED SKILL DEVELOPMENT & MASTERY ===== -->
+    <section class="section alt-section" id="skills">
+        <div class="container">
+            <h2 class="section-title">Advanced Skill Development & Mastery</h2>
+
+            <div class="skills-mastery-grid">
+                <!-- Skill 1 -->
+                <div class="skill-mastery-card">
+                    <div class="skill-mastery-header">
+                        <div class="skill-mastery-icon">🏗️</div>
+                        <h3>BIM & Systems Integration</h3>
+                    </div>
+                    <p>Mastery in Building Information Modeling (BIM) to coordinate complex infrastructure lifecycle
+                        data.</p>
+                    <div class="skill-artifact">
+                        <span class="artifact-label">Artifact: Python Script for Truss Analysis</span>
+                        <pre><code># Simple truss stiffness matrix calculation
+import numpy as np
+def truss_stiffness(L, A, E, theta):
+    c, s = np.cos(theta), np.sin(theta)
+    k = (E * A / L) * np.array([
+        [c*c, c*s, -c*c, -c*s],
+        [c*s, s*s, -c*s, -s*s],
+        [-c*c, -c*s, c*c, c*s],
+        [-c*s, -s*s, c*s, s*s]
+    ])
+    return k</code></pre>
+                    </div>
+                </div>
+
+                <!-- Skill 2 -->
+                <div class="skill-mastery-card">
+                    <div class="skill-mastery-header">
+                        <div class="skill-mastery-icon">🛤️</div>
+                        <h3>Sustainable Urban Design</h3>
+                    </div>
+                    <p>Competency in creating resilient civil designs that integrate green infrastructure and stormwater
+                        management.</p>
+                    <div class="skill-artifact">
+                        <span class="artifact-label">Artifact: Material Lifecycle Assessment</span>
+                        <p><em>(Implemented in the GreenFound project, evaluating the cradle-to-gate impact of
+                                low-carbon
+                                binders.)</em></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== COLLABORATIVE & LEADERSHIP EXPERIENCES ===== -->
+    <section class="section dark-section" id="leadership">
+        <div class="container">
+            <h2 class="section-title">Collaborative & Leadership Experiences</h2>
+            <div class="leadership-grid">
+                <div class="leadership-card">
+                    <h3>Site Engineer - Community Development</h3>
+                    <p><strong>Role:</strong> Spearheaded a team of 4 to design a sustainable drainage system for a
+                        local school.
+                    </p>
+                    <ul>
+                        <li><strong>Team Dynamics:</strong> Managed conflict between design and on-site implementation
+                            teams
+                            regarding material procurement by introducing digital inventory tracking.</li>
+                        <li><strong>Achievement:</strong> Completed the project 15% under budget while meeting all
+                            safety
+                            benchmarks.</li>
+                    </ul>
+                </div>
+                <div class="leadership-card">
+                    <h3>Student Ambassador - PDEU IEEE Civil</h3>
+                    <p><strong>Role:</strong> Organized technical workshops for over 200 freshmen.</p>
+                    <ul>
+                        <li><strong>Responsibility:</strong> Curated curriculum for Civil Engineering Fundamentals and
+                            coordinated
+                            with industry mentors.</li>
+                        <li><strong>Contribution:</strong> Increased student engagement in IEEE Civil activities by 35%
+                            through
+                            site-visit programs.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== GLOBAL AWARENESS & ETHICAL CONSIDERATIONS ===== -->
+    <section class="section alt-section" id="ethics">
+        <div class="container">
+            <h2 class="section-title">Global Awareness & Ethical Considerations</h2>
+            <div class="ethics-content">
+                <div class="ethics-block">
+                    <h3>Case Study: Ethical Structural Integrity in Urban Housing</h3>
+                    <p>During my research, I analyzed how substandard material usage in low-cost housing can lead to
+                        catastrophic
+                        failures. I advocated for transparency in material testing and lifecycle reporting in my
+                        projects.</p>
+                </div>
+                <div class="ethics-reflection">
+                    <h4>💡 Personal Reflection on Responsibility</h4>
+                    <p>I believe engineers are the custodians of public safety in the 21st century. My commitment is to
+                        build
+                        resilient infrastructure that respects environmental standards and avoids compromising on
+                        structural safety
+                        for profit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONCLUSION & SWOT ANALYSIS ===== -->
+    <section class="section dark-section" id="conclusion">
+        <div class="container">
+            <h2 class="section-title">Conclusion & Self-Assessment</h2>
+            <div class="conclusion-text">
+                <p>This portfolio reflects a journey of continuous synthesis—where technical proficiency meets ethical
+                    responsibility. I have learned that the most robust solutions are those developed through
+                    collaborative
+                    inquiry and interdisciplinary perspectives.</p>
+            </div>
+
+            <h3 class="swot-title">SWOT Analysis</h3>
+            <table class="swot-table">
+                <thead>
+                    <tr>
+                        <th>Strengths (S)</th>
+                        <th>Weaknesses (W)</th>
+                        <th>Opportunities (O)</th>
+                        <th>Threats (T)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Proficiency in AutoCAD/BIM; Strong grasp of sustainable material methodologies.</td>
+                        <td>New to large-scale site management; Still developing advanced geotech modeling skills.</td>
+                        <td>Infrastructure boom in India; Collaborative research opportunities with PDEU Civil Dept.
+                        </td>
+                        <td>Automated modular construction shifting job roles; Fluctuating cost of sustainable
+                            materials.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="section alt-section" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">Testimonials</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p>"Mahir's ability to bridge the gap between complex structural logic and site-specific challenges
+                        was
+                        instrumental in our project success."</p>
+                    <span class="testimonial-author">— Er. R. Sharma, Senior Consultant</span>
+                </div>
+                <div class="testimonial-card">
+                    <p>"A highly proactive engineer who brings structural clarity to design challenges. His contribution
+                        to our
+                        infrastructure project was invaluable."</p>
+                    <span class="testimonial-author">— Project Lead, UrbanBuild NGO</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== FUTURE ASPIRATIONS ===== -->
+    <section class="section alt-section" id="aspirations">
+        <div class="container">
+            <h2 class="section-title">Future Aspirations</h2>
+            <p class="aspire-intro">I envision myself as a structural engineer and sustainability advocate who builds
+                infrastructure that
+                genuinely makes a difference. Here's where I'm headed:</p>
+            <div class="aspire-grid">
+                <div class="aspire-card" id="aspire-fullstack">
+                    <div class="aspire-num">01</div>
+                    <h3>Structural Mastery</h3>
+                    <p>Design resilient urban architectures that withstand environmental stressors and serve future
+                        generations.
+                    </p>
+                </div>
+                <div class="aspire-card" id="aspire-ai">
+                    <div class="aspire-num">02</div>
+                    <h3>BIM-Driven Cities</h3>
+                    <p>Integrate Building Information Modeling (BIM) into urban planning to create data-rich, efficient
+                        cities.
+                    </p>
+                </div>
+                <div class="aspire-card" id="aspire-startup">
+                    <div class="aspire-num">03</div>
+                    <h3>Sustainable Impact</h3>
+                    <p>Launch innovative projects focused on low-carbon building materials and eco-friendly
+                        infrastructure.
+                    </p>
+                </div>
+                <div class="aspire-card" id="aspire-opensource">
+                    <div class="aspire-num">04</div>
+                    <h3>Professional Leadership</h3>
+                    <p>Contribute to governing codes and standards while mentoring the next generation of civil
+                        engineers.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER (Blue – matches original) ===== -->
+    <footer class="footer" id="footer">
+        <div class="footer-inner">
+            <div class="footer-col" id="footer-about">
+                <h4>Mahir Patel</h4>
+                <p>B.Tech – Civil Engineering</p>
+                <p>Pandit Deendayal Energy University</p>
+            </div>
+
+            <div class="footer-col" id="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#introduction">Introduction</a></li>
+                    <li><a href="#resume">Resume</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#leadership">Leadership</a></li>
+                    <li><a href="#conclusion">Conclusion</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col" id="footer-connect">
+                <h4>Connect</h4>
+                <div class="footer-icons">
+                    <a href="mailto:jaimin@example.com" class="footer-icon" id="footer-email" title="Email">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="4" width="20" height="16" rx="2" />
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" class="footer-icon" id="footer-linkedin"
+                        title="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                            <rect x="2" y="9" width="4" height="12" />
+                            <circle cx="4" cy="4" r="2" />
+                        </svg>
+                    </a>
+                    <a href="https://github.com" target="_blank" class="footer-icon" id="footer-github" title="GitHub">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M15 22v-4a4.8 4.8 0 0 0-1-3.2c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                            <path d="M9 18c-4.51 2-5-2-7-2" />
+                        </svg>
+                    </a>
+                    <a href="tel:+91" class="footer-icon" id="footer-phone" title="Phone">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.45 2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.88a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 Mahir Patel. All rights reserved. | "Learning Continuously, Creating Meaningfully."</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
